@@ -2,8 +2,8 @@
     "version":  "1.1.0",
     "downloadUrl":  "https://gh-proxy.com/https://raw.githubusercontent.com/wen634104281-svg/gallery-release/main/g5w1r8y3/pkg/gallery-organizer-1.1.0.zip",
     "pageUrl":  "https://github.com/wen634104281-svg/gallery-release",
-    "size":  94458,
-    "sha256":  "1444c1e8ec37c0961e2ce43e2f7569184558b71c6e0ec5006fbb6333d2fcc8eb",
-    "changelog":  "1. 新增「检查更新」：界面右下角版本号，点一下就能查最新版\n2. 更新包只含代码（server.js / public），解压覆盖原安装目录即可，图片与配置不受影响",
+    "size":  199458,
+    "sha256":  "c0cd5089fc7cba2337086a433c29b0f32c917e58049766082031bba330eae324",
+    "changelog":  "1. 界面右下角新增版本号「检查更新」，点一下即可查询最新版\n2. 以 v1.0.1 为基线合入，原有整理、导出、抠图功能不变",
     "releaseDate":  "2026-12-19"
 }
