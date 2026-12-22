@@ -1,9 +1,9 @@
 {
-    "version":  "1.1.2",
-    "downloadUrl":  "https://gh-proxy.com/https://raw.githubusercontent.com/wen634104281-svg/gallery-release/main/g5w1r8y3/pkg/gallery-organizer-1.1.2.zip",
+    "version":  "1.1.3",
+    "downloadUrl":  "https://gh-proxy.com/https://raw.githubusercontent.com/wen634104281-svg/gallery-release/main/g5w1r8y3/pkg/gallery-organizer-1.1.3.zip",
     "pageUrl":  "https://github.com/wen634104281-svg/gallery-release",
-    "size":  151196,
-    "sha256":  "5afc2b0b689d9ebf115a52b6b2e9d5f12a1c6e137ebaf60f363aef7873cf9096",
-    "changelog":  "1. 打开软件不再弹任何「是否加回商品库」的确认框，直接静默恢复\n2. 打开就回到上次编辑现场：同一个商品、同样的展开状态，自动滚到视野里\n3. 每步操作都记进 data/journal.jsonl，右下角「操作记录」可回看最近 200 步\n4. 刷新/关窗口不再丢最后一步：保存防抖 250ms + 关页面前再补一次落盘\n5. 想加回被移出的商品，改到「操作记录」面板里手动点，不会再自动打扰",
+    "size":  151973,
+    "sha256":  "f5e7ff223fa54c7871fd2cff30792c96749cfb8b0a87999c7290d79950a393f6",
+    "changelog":  "1. 修「每次打开弹一堆窗口」：软件已经在跑时，只把原来的窗口调到最前，不再新开第二个\n2. 修「窗口一片空白、商品数 0」：浏览器配置目录从 J: 网络盘改到本机磁盘，不再因为网络盘读写不上而白屏\n3. 启动时自动清理上次被强杀留下的浏览器锁文件\n4. 打开后自动把窗口置前；服务没起来会自动拉起再打开，不再直接弹出「后台服务已停止」",
     "releaseDate":  "2026-12-22"
 }
