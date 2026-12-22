@@ -1,9 +1,9 @@
 {
-    "version":  "1.1.1",
-    "downloadUrl":  "https://gh-proxy.com/https://raw.githubusercontent.com/wen634104281-svg/gallery-release/main/g5w1r8y3/pkg/gallery-organizer-1.1.1.zip",
+    "version":  "1.1.2",
+    "downloadUrl":  "https://gh-proxy.com/https://raw.githubusercontent.com/wen634104281-svg/gallery-release/main/g5w1r8y3/pkg/gallery-organizer-1.1.2.zip",
     "pageUrl":  "https://github.com/wen634104281-svg/gallery-release",
-    "size":  147823,
-    "sha256":  "8f9d8f8c5fe45ea97d9ec3a3f3c2c26588fc464a591424aa5110a4ea5e946670",
-    "changelog":  "1. 导出设置拆分：详情图的宽 / 高 / 容量独立设置，不再跟随主图和白底图（等比缩放、不放大、不裁剪）\n2. 修复启动后自动刷新、资料像丢了：改为异步还原 library.json（0.5~0.9 秒），不再全盘重扫导致服务被判死重启\n3. 视频槽位与素材池的每个视频自动标出画面比例（3:4、9:16、16:9 等），9:16 槽位改为完整显示不裁画面\n4. 冷启动更快：AI 抠图引擎改为惰性加载，不用抠图时 4 秒内即可用",
+    "size":  151196,
+    "sha256":  "5afc2b0b689d9ebf115a52b6b2e9d5f12a1c6e137ebaf60f363aef7873cf9096",
+    "changelog":  "1. 打开软件不再弹任何「是否加回商品库」的确认框，直接静默恢复\n2. 打开就回到上次编辑现场：同一个商品、同样的展开状态，自动滚到视野里\n3. 每步操作都记进 data/journal.jsonl，右下角「操作记录」可回看最近 200 步\n4. 刷新/关窗口不再丢最后一步：保存防抖 250ms + 关页面前再补一次落盘\n5. 想加回被移出的商品，改到「操作记录」面板里手动点，不会再自动打扰",
     "releaseDate":  "2026-12-22"
 }
