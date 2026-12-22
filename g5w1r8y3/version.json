@@ -1,9 +1,9 @@
 {
-    "version":  "1.1.0",
-    "downloadUrl":  "https://gh-proxy.com/https://raw.githubusercontent.com/wen634104281-svg/gallery-release/main/g5w1r8y3/pkg/gallery-organizer-1.1.0.zip",
+    "version":  "1.1.1",
+    "downloadUrl":  "https://gh-proxy.com/https://raw.githubusercontent.com/wen634104281-svg/gallery-release/main/g5w1r8y3/pkg/gallery-organizer-1.1.1.zip",
     "pageUrl":  "https://github.com/wen634104281-svg/gallery-release",
-    "size":  199458,
-    "sha256":  "c0cd5089fc7cba2337086a433c29b0f32c917e58049766082031bba330eae324",
-    "changelog":  "1. 界面右下角新增版本号「检查更新」，点一下即可查询最新版\n2. 以 v1.0.1 为基线合入，原有整理、导出、抠图功能不变",
-    "releaseDate":  "2026-12-19"
+    "size":  147823,
+    "sha256":  "8f9d8f8c5fe45ea97d9ec3a3f3c2c26588fc464a591424aa5110a4ea5e946670",
+    "changelog":  "1. 导出设置拆分：详情图的宽 / 高 / 容量独立设置，不再跟随主图和白底图（等比缩放、不放大、不裁剪）\n2. 修复启动后自动刷新、资料像丢了：改为异步还原 library.json（0.5~0.9 秒），不再全盘重扫导致服务被判死重启\n3. 视频槽位与素材池的每个视频自动标出画面比例（3:4、9:16、16:9 等），9:16 槽位改为完整显示不裁画面\n4. 冷启动更快：AI 抠图引擎改为惰性加载，不用抠图时 4 秒内即可用",
+    "releaseDate":  "2026-12-22"
 }
