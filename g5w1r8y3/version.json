@@ -1,8 +1,8 @@
 {
-  "version": "1.2.0",
-  "downloadUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/wen634104281-svg/gallery-release/main/g5w1r8y3/pkg/gallery-organizer-1.2.0.zip",
+  "version": "1.3.0",
+  "downloadUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/wen634104281-svg/gallery-release/main/g5w1r8y3/pkg/gallery-organizer-1.3.0.zip",
   "pageUrl": "https://github.com/wen634104281-svg/gallery-release",
-  "size": 163666,
-  "sha256": "4b1c8b55c10e2319abf6e25b72889d3d4b96d2d8dd1441bec207148e2fb5f0a1",
-  "changelog": "1. 支持从任意文件夹直接拖单张 / 多张图片进软件：拖到槽位就直接放那格，拖到空白处先进素材池（以前只能拖文件夹，拖图片会卡在「松手导入这个文件夹」）\n2. 修拖放卡死：无论拖文件夹、压缩包还是图片，界面都不会再卡在落点提示上，拖拽中途松开也会自动收起\n3. 新增「分型号配图」：一个商品可以给每个型号各配一套主图 / SKU / 详情 / 白底 / 3:4 / 视频；顶部标签直接标出「专属」还是「沿用通用」，改动自动隔离，通用配置不受影响\n4. 导出按型号拆分：单独配过图的型号会导出成「商品名-型号」独立文件夹（内含 6 类子目录 + 商品清单.csv + specs.json），上架助手导入后每个型号就是一件独立商品\n5. 导出目录额外写 specs.json（标题 / 颜色 / 型号 / 材质），上架助手能直接读到型号，型号不再是「待补」\n6. 版本号显示在右下角，联网时自动检查更新"
+  "size": 165622,
+  "sha256": "bc09bd55d6baef0c8cac0323d4606ddb23f175f589c008dcc98f4f0086968820",
+  "changelog": "1. SKU 图按型号区分：一个商品有几个型号就有几排 SKU 图，按「型号 × 颜色」分开放（小米18-黑 / 小米18-白 / 小米18Pro-黑 / 小米18Pro-白）；颜色是所有型号共用的一份\n2. 主图 / 详情图 / 白底图 / 视频 / 3:4 主图所有型号共用同一套，不再按型号重复整套配置\n3. 导出仍是一个商品一个文件夹；SKU 图文件名带型号（如 SKU图01-【黑色】-小米18.jpg），清单和 specs.json 里写出型号与 SKU 的对应关系\n4. 上一版按型号整套拆分的功能已调整为本版方案\n5. 保留 1.2.0 的外部图片拖入、拖放卡死修复、版本号与在线更新（多通道取最新）"
 }
