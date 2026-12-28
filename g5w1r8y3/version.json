@@ -1,9 +1,8 @@
 {
-    "version":  "1.1.3",
-    "downloadUrl":  "https://gh-proxy.com/https://raw.githubusercontent.com/wen634104281-svg/gallery-release/main/g5w1r8y3/pkg/gallery-organizer-1.1.3.zip",
-    "pageUrl":  "https://github.com/wen634104281-svg/gallery-release",
-    "size":  151973,
-    "sha256":  "f5e7ff223fa54c7871fd2cff30792c96749cfb8b0a87999c7290d79950a393f6",
-    "changelog":  "1. 修「每次打开弹一堆窗口」：软件已经在跑时，只把原来的窗口调到最前，不再新开第二个\n2. 修「窗口一片空白、商品数 0」：浏览器配置目录从 J: 网络盘改到本机磁盘，不再因为网络盘读写不上而白屏\n3. 启动时自动清理上次被强杀留下的浏览器锁文件\n4. 打开后自动把窗口置前；服务没起来会自动拉起再打开，不再直接弹出「后台服务已停止」",
-    "releaseDate":  "2026-12-22"
+  "version": "1.2.0",
+  "downloadUrl": "https://gh-proxy.com/https://raw.githubusercontent.com/wen634104281-svg/gallery-release/main/g5w1r8y3/pkg/gallery-organizer-1.2.0.zip",
+  "pageUrl": "https://github.com/wen634104281-svg/gallery-release",
+  "size": 163363,
+  "sha256": "0a21b787507957ec83173e85f48953f9a4eea6551ce5ff8c0395d1a5ee53d5eb",
+  "changelog": "1. 支持从任意文件夹直接拖单张 / 多张图片进软件：拖到槽位就直接放那格，拖到空白处先进素材池（以前只能拖文件夹，拖图片会卡在「松手导入这个文件夹」）\n2. 修拖放卡死：无论拖文件夹、压缩包还是图片，界面都不会再卡在落点提示上，拖拽中途松开也会自动收起\n3. 新增「分型号配图」：一个商品可以给每个型号各配一套主图 / SKU / 详情 / 白底 / 3:4 / 视频；顶部标签直接标出「专属」还是「沿用通用」，改动自动隔离，通用配置不受影响\n4. 导出按型号拆分：单独配过图的型号会导出成「商品名-型号」独立文件夹（内含 6 类子目录 + 商品清单.csv + specs.json），上架助手导入后每个型号就是一件独立商品\n5. 导出目录额外写 specs.json（标题 / 颜色 / 型号 / 材质），上架助手能直接读到型号，型号不再是「待补」\n6. 版本号显示在右下角，联网时自动检查更新"
 }
